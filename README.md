@@ -2,3 +2,4 @@
 
 Questo è il mio primo progetto con Git!
 Sto imparando il controllo versione.Seconda riga aggiunta!
+Terza modifica fatta da VS Code!
